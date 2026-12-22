@@ -1,4 +1,4 @@
-package edu.rafael.primeirasemana;
+package edu.rafael.anatomia;
 public class MinhaClasse {
     public static void main(String[] args) {
 
