@@ -1,0 +1,48 @@
+# ============================================
+# Git Ignore - Projeto Java
+# ============================================
+
+# Arquivos compilados
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Diretórios de saída/build
+bin/
+out/
+build/
+target/
+dist/
+classes/
+
+# Pacotes baixados por gerenciadores (Maven/Gradle)
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs e editores
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated/
+*.sublime-workspace
+*.sublime-project
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+*.swp
+*~
